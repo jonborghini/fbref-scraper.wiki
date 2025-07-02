@@ -47,4 +47,4 @@ You can also modify which seasons are scraped:
 seasons = ['2023-2024', '2022-2023', '2021-2022']
 ```
 # 🙋 Need help?
-Open an [Issue](https://github.com/your_username/fbref-scraper/issues) or check the [README](https://github.com/your_username/fbref-scraper#readme) for more info.
+Open an [Issue](https://github.com/jonborghini/fbref-scraper/issues) or check the [README](https://github.com/jonborghini/fbref-scraper#readme) for more info.
