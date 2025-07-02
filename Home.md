@@ -1,0 +1,1 @@
+Welcome to the FBref Scraper wiki! This project scrapes football match data (results, stats, metadata) from FBref.com. Use the sidebar to learn more.
